@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .responsive p {
+            font-size: 1.2em;
+            margin: 5%;
+        }
+
+        @media (max-width: 600px) {
+            .responsive p {
+                font-size: 1em;
+                margin: 10%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Use % and em units to create a 
+    paragraph section that adjusts font size and margin based on screen width -->
+    <div class="responsive">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat, facere!</p>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .pricing-table {
+            display: flex;
+            gap: 2rem;
+            padding: 2rem;
+        }
+
+        .pricing-card {
+            flex: 1;
+            background: #f4f4f4;
+            padding: 2em;
+            font-size: 1rem;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .pricing-card {
+                font-size: 0.9rem;
+                padding: 1.5em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Create a pricing table where each 
+    card adjusts padding, font size, and width using rem and em. -->
+    <div class="pricing-table">
+        <div class="pricing-card">Basic</div>
+        <div class="pricing-card">Pro</div>
+    </div>
+</body>
+
+</html>

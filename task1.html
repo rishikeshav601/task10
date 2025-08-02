@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>two-column layout</title>
+    <style>
+        .columns {
+            display: flex;
+        }
+
+        .column {
+            flex: 1;
+            padding: 20px;
+            background-color: lightblue;
+        }
+
+        @media (max-width: 768px) {
+            .columns {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Create a two-column layout that stacks 
+     into a single column on mobile screens using media queries. -->
+    <div class="columns">
+        <div class="column">left</div>
+        <div class="column">right</div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .bg-change {
+            padding: 50px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            .bg-change {
+                background-color: lightcoral;
+            }
+        }
+
+        @media (min-width: 601px) and (max-width: 1024px) {
+            .bg-change {
+                background-color: lightgreen;
+            }
+        }
+
+        @media (min-width: 1025px) {
+            .bg-change {
+                background-color: lightblue;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Apply media queries to change the background color of 
+     the website based on different screen sizes (e.g., mobile, tablet, desktop). -->
+    <div class="bg-change">Resize screen to see background color change</div>
+</body>
+
+</html>

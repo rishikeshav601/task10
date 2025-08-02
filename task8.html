@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .gallery img {
+            width: 100%;
+            display: block;
+            
+        }
+
+        @media (max-width: 768px) {
+            .gallery {
+                display: flex;
+                overflow-x: auto;
+                gap: 10px;
+            }
+
+            .gallery img {
+                flex: 0 0 auto;
+                width: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Design an image gallery that switches 
+     from a grid to a slider layout (horizontally scrollable) on mobile. -->
+    <div class="gallery">
+        <img src="./1000199032.jpg" />
+        <img src="./1000199575.jpg" />
+        <img src="./1000201023.jpg" />
+    </div>
+</body>
+
+</html>
